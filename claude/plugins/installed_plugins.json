@@ -8,7 +8,11 @@
         "version": "1.0.0",
         "installedAt": "2026-07-17T19:54:02.978Z",
         "lastUpdated": "2026-07-17T19:54:02.978Z",
-        "gitCommitSha": "2c606141936f1eeef17fa3043a72095b4765b9c2"
+        "gitCommitSha": "2c606141936f1eeef17fa3043a72095b4765b9c2",
+        "entryDeclarations": {
+          "strict": true,
+          "relativeSource": "./"
+        }
       }
     ],
     "i-have-adhd@i-have-adhd": [
@@ -18,7 +22,11 @@
         "version": "0.1.0",
         "installedAt": "2026-08-05T01:43:06.524Z",
         "lastUpdated": "2026-08-05T01:43:06.524Z",
-        "gitCommitSha": "d05af1e4ac2259846e81686d14180d46d84acc2d"
+        "gitCommitSha": "d05af1e4ac2259846e81686d14180d46d84acc2d",
+        "entryDeclarations": {
+          "strict": true,
+          "relativeSource": "./"
+        }
       }
     ],
     "ui-ux-pro-max@ui-ux-pro-max-skill": [
@@ -28,7 +36,11 @@
         "version": "2.13.0",
         "installedAt": "2026-08-25T12:35:01.615Z",
         "lastUpdated": "2026-08-25T12:35:01.615Z",
-        "gitCommitSha": "9f1824aa7bd87b7a2db8e19afd7fbe40d5f354e5"
+        "gitCommitSha": "9f1824aa7bd87b7a2db8e19afd7fbe40d5f354e5",
+        "entryDeclarations": {
+          "strict": false,
+          "relativeSource": "./"
+        }
       }
     ],
     "caveman@caveman": [
@@ -38,7 +50,11 @@
         "version": "17f9f2ec2377",
         "installedAt": "2026-08-28T05:41:43.250Z",
         "lastUpdated": "2026-08-28T05:41:43.250Z",
-        "gitCommitSha": "17f9f2ec2377b0bfe16b52ee03a462e7f0a02bc8"
+        "gitCommitSha": "17f9f2ec2377b0bfe16b52ee03a462e7f0a02bc8",
+        "entryDeclarations": {
+          "strict": true,
+          "relativeSource": "./"
+        }
       }
     ],
     "superpowers@claude-plugins-official": [
@@ -58,7 +74,11 @@
         "version": "2.0.3",
         "installedAt": "2026-10-10T22:41:49.403Z",
         "lastUpdated": "2026-10-10T22:41:49.403Z",
-        "gitCommitSha": "442fc9d6c89b1e937e6f7a477e7071ea75fcbea4"
+        "gitCommitSha": "442fc9d6c89b1e937e6f7a477e7071ea75fcbea4",
+        "entryDeclarations": {
+          "strict": true,
+          "relativeSource": "./plugins/insecure-defaults"
+        }
       }
     ],
     "supply-chain-risk-auditor@trailofbits": [
@@ -68,7 +88,11 @@
         "version": "2.0.4",
         "installedAt": "2026-10-10T22:41:57.046Z",
         "lastUpdated": "2026-10-10T22:41:57.046Z",
-        "gitCommitSha": "442fc9d6c89b1e937e6f7a477e7071ea75fcbea4"
+        "gitCommitSha": "442fc9d6c89b1e937e6f7a477e7071ea75fcbea4",
+        "entryDeclarations": {
+          "strict": true,
+          "relativeSource": "./plugins/supply-chain-risk-auditor"
+        }
       }
     ],
     "sharp-edges@trailofbits": [
@@ -78,7 +102,11 @@
         "version": "1.1.3",
         "installedAt": "2026-10-10T22:42:04.502Z",
         "lastUpdated": "2026-10-10T22:42:04.502Z",
-        "gitCommitSha": "442fc9d6c89b1e937e6f7a477e7071ea75fcbea4"
+        "gitCommitSha": "442fc9d6c89b1e937e6f7a477e7071ea75fcbea4",
+        "entryDeclarations": {
+          "strict": true,
+          "relativeSource": "./plugins/sharp-edges"
+        }
       }
     ],
     "differential-review@trailofbits": [
@@ -88,7 +116,11 @@
         "version": "1.1.4",
         "installedAt": "2026-10-10T22:42:12.333Z",
         "lastUpdated": "2026-10-10T22:42:12.333Z",
-        "gitCommitSha": "442fc9d6c89b1e937e6f7a477e7071ea75fcbea4"
+        "gitCommitSha": "442fc9d6c89b1e937e6f7a477e7071ea75fcbea4",
+        "entryDeclarations": {
+          "strict": true,
+          "relativeSource": "./plugins/differential-review"
+        }
       }
     ],
     "firebase-apk-scanner@trailofbits": [
@@ -98,7 +130,11 @@
         "version": "2.2.2",
         "installedAt": "2026-10-10T22:42:22.415Z",
         "lastUpdated": "2026-10-10T22:42:22.415Z",
-        "gitCommitSha": "442fc9d6c89b1e937e6f7a477e7071ea75fcbea4"
+        "gitCommitSha": "442fc9d6c89b1e937e6f7a477e7071ea75fcbea4",
+        "entryDeclarations": {
+          "strict": true,
+          "relativeSource": "./plugins/firebase-apk-scanner"
+        }
       }
     ]
   }
