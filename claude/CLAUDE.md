@@ -140,4 +140,11 @@ For projects under `E:\Claude_libary\Wsi` (Wattanasuk company work) the live ser
 is the Wattanasuk VPS. Its address, SSH port, user and password are in
 `E:\Claude_libary\Wsi\wattanasuk-vps.md`. Read them from there and never copy the
 password anywhere else. This server is for Wattanasuk projects only: never use it
-for any other project, and never use my private VPS (REDACTED-IP) for Wattanasuk.
+for any other project.
+
+# Old Netherlands VPS is gone
+
+I no longer rent the Netherlands VPS (REDACTED-IP). Since December 2026 that
+address belongs to someone else. Never connect to it, never send anything to it,
+and never suggest it for any project. Its SSH host key changing is expected, not
+an attack on me.
