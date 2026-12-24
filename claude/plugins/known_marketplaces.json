@@ -46,5 +46,13 @@
     },
     "installLocation": "C:\\Users\\9800x3d\\.claude\\plugins\\marketplaces\\trailofbits",
     "lastUpdated": "2026-10-10T22:42:22.349Z"
+  },
+  "llm-wiki": {
+    "source": {
+      "source": "github",
+      "repo": "nvk/llm-wiki"
+    },
+    "installLocation": "C:\\Users\\9800x3d\\.claude\\plugins\\marketplaces\\llm-wiki",
+    "lastUpdated": "2026-12-24T17:11:12.476Z"
   }
 }

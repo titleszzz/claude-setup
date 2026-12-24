@@ -136,6 +136,20 @@
           "relativeSource": "./plugins/firebase-apk-scanner"
         }
       }
+    ],
+    "wiki@llm-wiki": [
+      {
+        "scope": "user",
+        "installPath": "C:\\Users\\9800x3d\\.claude\\plugins\\cache\\llm-wiki\\wiki\\1.0.0",
+        "version": "1.0.0",
+        "installedAt": "2026-12-24T17:11:13.216Z",
+        "lastUpdated": "2026-12-24T17:11:13.216Z",
+        "gitCommitSha": "d60674ff785e5c6d35322657d7839a7c0bdd3ca7",
+        "entryDeclarations": {
+          "strict": true,
+          "relativeSource": "./claude-plugin"
+        }
+      }
     ]
   }
 }

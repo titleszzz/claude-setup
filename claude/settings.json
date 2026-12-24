@@ -89,7 +89,8 @@
     "supply-chain-risk-auditor@trailofbits": true,
     "sharp-edges@trailofbits": true,
     "differential-review@trailofbits": true,
-    "firebase-apk-scanner@trailofbits": true
+    "firebase-apk-scanner@trailofbits": true,
+    "wiki@llm-wiki": true
   },
   "extraKnownMarketplaces": {
     "karpathy-skills": {
@@ -120,6 +121,12 @@
       "source": {
         "source": "github",
         "repo": "trailofbits/skills"
+      }
+    },
+    "llm-wiki": {
+      "source": {
+        "source": "github",
+        "repo": "nvk/llm-wiki"
       }
     }
   },
