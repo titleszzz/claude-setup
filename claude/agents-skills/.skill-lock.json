@@ -108,6 +108,28 @@
       "skillFolderHash": "eeeb2dc8c628fc355df1bc4e7a776f4939dac8d3",
       "installedAt": "2026-09-08T01:09:31.707Z",
       "updatedAt": "2026-09-08T01:09:31.707Z"
+    },
+    "reverse-any-video": {
+      "source": "heygen-com/hyperframes",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/heygen-com/hyperframes.git",
+      "ref": "v0.10.68",
+      "skillPath": "skills/reverse-any-video/SKILL.md",
+      "skillFolderHash": "9d98b08e15344707d7022ba51c35a32afa22f203",
+      "pluginName": "core-skills",
+      "installedAt": "2026-12-24T16:32:42.088Z",
+      "updatedAt": "2026-12-24T16:32:42.088Z"
+    },
+    "style-sampling": {
+      "source": "heygen-com/hyperframes",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/heygen-com/hyperframes.git",
+      "ref": "v0.10.68",
+      "skillPath": "skills/style-sampling/SKILL.md",
+      "skillFolderHash": "31f636130cb12e4718ee4d5b64ac178a3c0c7343",
+      "pluginName": "core-skills",
+      "installedAt": "2026-12-24T16:32:42.091Z",
+      "updatedAt": "2026-12-24T16:32:42.091Z"
     }
   },
   "dismissed": {
