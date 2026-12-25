@@ -150,6 +150,20 @@
           "relativeSource": "./claude-plugin"
         }
       }
+    ],
+    "elevenlabs@elevenlabs": [
+      {
+        "scope": "user",
+        "installPath": "C:\\Users\\9800x3d\\.claude\\plugins\\cache\\elevenlabs\\elevenlabs\\0.5.1",
+        "version": "0.5.1",
+        "installedAt": "2026-12-25T07:08:32.664Z",
+        "lastUpdated": "2026-12-25T07:08:32.664Z",
+        "gitCommitSha": "f94b624e8dcfab89a500651fe1963b9122098882",
+        "entryDeclarations": {
+          "strict": true,
+          "relativeSource": "./"
+        }
+      }
     ]
   }
 }

@@ -90,7 +90,8 @@
     "sharp-edges@trailofbits": true,
     "differential-review@trailofbits": true,
     "firebase-apk-scanner@trailofbits": true,
-    "wiki@llm-wiki": true
+    "wiki@llm-wiki": true,
+    "elevenlabs@elevenlabs": true
   },
   "extraKnownMarketplaces": {
     "karpathy-skills": {
@@ -127,6 +128,12 @@
       "source": {
         "source": "github",
         "repo": "nvk/llm-wiki"
+      }
+    },
+    "elevenlabs": {
+      "source": {
+        "source": "github",
+        "repo": "elevenlabs/plugin"
       }
     }
   },

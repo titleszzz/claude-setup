@@ -54,5 +54,13 @@
     },
     "installLocation": "C:\\Users\\9800x3d\\.claude\\plugins\\marketplaces\\llm-wiki",
     "lastUpdated": "2026-12-24T17:11:12.476Z"
+  },
+  "elevenlabs": {
+    "source": {
+      "source": "github",
+      "repo": "elevenlabs/plugin"
+    },
+    "installLocation": "C:\\Users\\9800x3d\\.claude\\plugins\\marketplaces\\elevenlabs",
+    "lastUpdated": "2026-12-25T07:08:31.793Z"
   }
 }
